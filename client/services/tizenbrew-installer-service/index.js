@@ -300,6 +300,7 @@ module.exports.onStart = function () {
                     if (!checkPrecondition()) return;
                     const fileBuffer = Buffer.from(payload, 'base64');
                     resignOrInstall(fileBuffer);
+                    break;
                 }
                 case Events.DeleteConfiguration: {
                     const config = readConfig();
